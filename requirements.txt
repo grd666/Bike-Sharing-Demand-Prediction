@@ -1,0 +1,11 @@
+numpy            
+pandas           
+matplotlib  
+scikit-learn       
+torch                 
+torch-geometric    
+livelossplot           
+tqdm            
+IPython       
+xgboost         
+folium               
